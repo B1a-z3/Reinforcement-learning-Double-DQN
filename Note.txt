@@ -1,0 +1,1 @@
+Part - 2 of the assignment is under the file name Part_2_A5.ipynb. It is using Freeway environment using gymnasium framework. Please disregard the part 2 in the file ML_A5.ipynb. Previously I tried implementing Q learning with neural network on Breakout game, since it was computationally expensive, I switched the environment to Freeway. 
